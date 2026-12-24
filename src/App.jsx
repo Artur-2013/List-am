@@ -1,9 +1,11 @@
 import { useState } from 'react';
 import { Header } from './components/header.jsx';
+import { Hero } from './components/Hero';
 
 export default function App() {
   const [voronum, setVoronum] = useState('');
   const [bajinnerBacE, setBajinnerBacE] = useState(false);
+  const [yntrvacBajin, setYntrvacBajin] = useState(null);
 
   const handleNkarVoronum = () => {
     console.log('Նկարով որոնման մոդալը բացվում է');
@@ -33,10 +35,12 @@ export default function App() {
           </p>
         )}
 
-        {/* Այստեղ կավելացնենք քարտերի ցանցը և հետո՝ Zustand-ով ֆավորիտների էջը */}
-        <section className="rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center text-sm text-slate-500">
-          Հաջորդ մասը՝ հայտարարությունների բլոկը կամ կատեգորիաները
-        </section>
+        <Hero
+          yntrvacBajin={yntrvacBajin}
+          onBajinClick={(bajin) => setYntrvacBajin(bajin.id)}
+          onBiznesClick={(ej) => console.log('Բիզնես էջ՝', ej)}
+          onBannerClick={(qart) => console.log('Բաններ՝', qart)}
+        />
       </main>
     </div>
   );

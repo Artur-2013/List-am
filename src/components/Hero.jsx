@@ -1,30 +1,110 @@
 const BAJINNER = [
-  { id: 'real-estate', anvanum: 'Անշարժ գույք', nkar: 'https://placehold.co/180x96/f3f4f6/1e293b?text=Real+Estate' },
-  { id: 'transport', anvanum: 'Տրանսպորտ', nkar: 'https://placehold.co/180x96/f3f4f6/1e293b?text=Transport' },
-  { id: 'parts', anvanum: 'Պահեստամասեր և աքսեսուարներ', nkar: 'https://placehold.co/180x96/f3f4f6/1e293b?text=Parts' },
-  { id: 'electronics', anvanum: 'Էլեկտրոնիկա', nkar: 'https://placehold.co/180x96/f3f4f6/1e293b?text=Electronics' },
-  { id: 'jobs', anvanum: 'Աշխատանք', nkar: 'https://placehold.co/180x96/f3f4f6/1e293b?text=Jobs' },
-  { id: 'services', anvanum: 'Ծառայություններ', nkar: 'https://placehold.co/180x96/f3f4f6/1e293b?text=Services' },
+  {
+    id: 'real-estate',
+    anvanum: 'Անշարժ գույք',
+    nkar: 'https://i.pinimg.com/1200x/2d/7c/0a/2d7c0a0fa9f485e9d3ca619349097cbb.jpg',
+  },
+  {
+    id: 'transport',
+    anvanum: 'Տրանսպորտ',
+    nkar: 'https://i.pinimg.com/1200x/2c/5f/c8/2c5fc8674717fef1ea07107edc348a42.jpg',
+  },
+  {
+    id: 'parts',
+    anvanum: 'Պահեստամասեր և աքսեսուարներ',
+    nkar: 'https://i.pinimg.com/1200x/80/72/27/80722728a2da2bc51bb2bbf161b4fb76.jpg',
+  },
+  {
+    id: 'electronics',
+    anvanum: 'Էլեկտրոնիկա',
+    nkar: 'https://i.pinimg.com/736x/84/d1/f3/84d1f31a6dc6ffdc995b521dfe1c7db7.jpg',
+  },
+  {
+    id: 'jobs',
+    anvanum: 'Աշխատանք',
+    nkar: 'https://i.pinimg.com/736x/03/8e/23/038e2314a88a681a2e9b95643568e14c.jpg',
+  },
+  {
+    id: 'services',
+    anvanum: 'Ծառայություններ',
+    nkar: 'https://i.pinimg.com/1200x/30/b4/f5/30b4f5b35d35e4869aac7ffdee03a4ba.jpg',
+  },
 ];
 
 const BIZNES_EJER = [
-  { id: 'darakashar', anvanum: 'Darakashar', nkar: 'https://placehold.co/96x96/ffffff/1677ff?text=D' },
-  { id: 'cars', anvanum: 'CARS', nkar: 'https://placehold.co/96x96/0f172a/ffffff?text=CARS' },
-  { id: 'aea', anvanum: 'AEA Motors', nkar: 'https://placehold.co/96x96/111827/ffffff?text=AEA' },
-  { id: 'everest', anvanum: 'Everest', nkar: 'https://placehold.co/96x96/ffffff/0f172a?text=E' },
-  { id: 'mi', anvanum: 'Mi', nkar: 'https://placehold.co/96x96/fef2f2/ea580c?text=MI' },
-  { id: 'autocomplex', anvanum: 'Autocomplex', nkar: 'https://placehold.co/96x96/111827/facc15?text=AUTO' },
-  { id: 'pm', anvanum: 'PM', nkar: 'https://placehold.co/96x96/09090b/ffffff?text=PM' },
-  { id: 'kugoo', anvanum: 'Kugoo', nkar: 'https://placehold.co/96x96/ffffff/f97316?text=G' },
+  {
+    id: 'darakashar',
+    anvanum: 'Darakashar',
+    nkar: 'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    id: 'cars',
+    anvanum: 'CARS',
+    nkar: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    id: 'aea',
+    anvanum: 'AEA Motors',
+    nkar: 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    id: 'everest',
+    anvanum: 'Everest',
+    nkar: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    id: 'mi',
+    anvanum: 'Mi',
+    nkar: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    id: 'autocomplex',
+    anvanum: 'Autocomplex',
+    nkar: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    id: 'pm',
+    anvanum: 'PM',
+    nkar: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=200&q=80',
+  },
+  {
+    id: 'kugoo',
+    anvanum: 'Kugoo',
+    nkar: 'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=200&q=80',
+  },
 ];
 
 const XORHURD_QARTER = [
-  { id: 'security', vernagir: 'Ձեր անվտանգու...', nkar: 'https://placehold.co/140x120/ffedd5/9a3412?text=Safe' },
-  { id: 'new-year', vernagir: 'Որտեղ նշել Ամանորը', nkar: 'https://placehold.co/140x120/e0f2fe/0369a1?text=NY' },
-  { id: 'verify', vernagir: 'Նույնականա...', nkar: 'https://placehold.co/140x120/ecfeff/0e7490?text=ID' },
-  { id: 'bonus', vernagir: 'Ամանորյա բոնուս', nkar: 'https://placehold.co/140x120/dbeafe/1d4ed8?text=Bonus' },
-  { id: 'items', vernagir: 'Ամանորյա ապրանքներ', nkar: 'https://placehold.co/140x120/dcfce7/15803d?text=Tree' },
-  { id: 'sell', vernagir: 'Ինչպես վաճառել List...', nkar: 'https://placehold.co/140x120/fef9c3/a16207?text=Sell' },
+  {
+    id: 'security',
+    vernagir: 'Ձեր անվտանգու...',
+    nkar: 'https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=300&q=80',
+  },
+  {
+    id: 'new-year',
+    vernagir: 'Որտեղ նշել Ամանորը',
+    nkar: 'https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=300&q=80',
+  },
+  {
+    id: 'verify',
+    vernagir: 'Նույնականա...',
+    nkar: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=300&q=80',
+  },
+  {
+    id: 'bonus',
+    vernagir: 'Ամանորյա բոնուս',
+    nkar: 'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=300&q=80',
+  },
+  {
+    id: 'items',
+    vernagir: 'Ամանորյա ապրանքներ',
+    nkar: 'https://images.unsplash.com/photo-1544967082-d9d25d867d66?auto=format&fit=crop&w=300&q=80',
+  },
+  {
+    id: 'sell',
+    vernagir: 'Ինչպես վաճառել List...',
+    nkar: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=300&q=80',
+  },
 ];
 
 export function Hero({
