@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Header } from './components/header.jsx';
 import { Hero } from './components/Hero';
 import { Araqumov } from './components/Araqumov';
+import { Cars } from './components/Cars';
 
 export default function App() {
   const [voronum, setVoronum] = useState('');
@@ -48,6 +49,12 @@ export default function App() {
           onQartClick={(apranq) => console.log('Ապրանք՝', apranq)}
           onFavoritClick={(apranq) => console.log('Ֆավորիտ՝', apranq)}
           onZambyuxClick={(apranq) => console.log('Զամբյուղ՝', apranq)}
+        />
+
+        <Cars
+          onTesnelBolore={() => console.log('Բոլոր մեքենաները')}
+          onQartClick={(meqena) => console.log('Մեքենա՝', meqena)}
+          onFavoritClick={(meqena) => console.log('Ֆավորիտ՝', meqena)}
         />
       </main>
     </div>
