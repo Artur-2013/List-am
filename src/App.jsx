@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Header } from './components/header.jsx';
 import { Hero } from './components/Hero';
+import { Araqumov } from './components/Araqumov';
 
 export default function App() {
   const [voronum, setVoronum] = useState('');
@@ -40,6 +41,13 @@ export default function App() {
           onBajinClick={(bajin) => setYntrvacBajin(bajin.id)}
           onBiznesClick={(ej) => console.log('Բիզնես էջ՝', ej)}
           onBannerClick={(qart) => console.log('Բաններ՝', qart)}
+        />
+
+        <Araqumov
+          onTesnelBolore={() => console.log('Բոլոր առաքումով ապրանքները')}
+          onQartClick={(apranq) => console.log('Ապրանք՝', apranq)}
+          onFavoritClick={(apranq) => console.log('Ֆավորիտ՝', apranq)}
+          onZambyuxClick={(apranq) => console.log('Զամբյուղ՝', apranq)}
         />
       </main>
     </div>
