@@ -3,6 +3,7 @@ import { Header } from './components/header.jsx';
 import { Hero } from './components/Hero';
 import { Araqumov } from './components/Araqumov';
 import { Cars } from './components/Cars';
+import { Footer } from './components/Footer';
 
 export default function App() {
   const [voronum, setVoronum] = useState('');
@@ -57,6 +58,8 @@ export default function App() {
           onFavoritClick={(meqena) => console.log('Ֆավորիտ՝', meqena)}
         />
       </main>
+
+      <Footer />
     </div>
   );
 }
